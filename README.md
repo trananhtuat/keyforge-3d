@@ -14,7 +14,7 @@ Type on your real keyboard to trigger real-time 3D key travel, RGB light waves, 
 
 <br />
 
-![KeyForge 3D Banner](./assets/banner.png)
+![KeyForge 3D Banner](https://github.com/user-attachments/assets/70eaabf6-25ea-4714-98ef-05e24f799bac)
 
 *🇬🇧 [English Prompts](./PROMPTS_EN.md)  •  🇻🇳 [Bộ câu lệnh Tiếng Việt](./PROMPTS_VI.md)  •  📄 [Product Spec](./spec.md)*
 
