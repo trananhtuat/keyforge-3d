@@ -6,7 +6,7 @@
 
 Type on your real keyboard to trigger real-time 3D key travel, RGB light waves, synthesized mechanical switch acoustics, live material customization, and a scroll-driven 5-layer exploded view at 60fps.
 
-![Live Demo]() 
+![Live Demo](https://trananhtuat.github.io/keyforge-3d/) 
 
 <br/>
 
