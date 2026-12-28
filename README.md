@@ -10,7 +10,7 @@ Type on your real keyboard to trigger real-time 3D key travel, RGB light waves, 
 
 <br/>
 
-![YouTube Tutorial]()
+![YouTube Tutorial](https://youtu.be/gznaLbd-AJ8)
 
 <br />
 
